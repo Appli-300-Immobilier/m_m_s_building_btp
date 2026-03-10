@@ -6,9 +6,9 @@
 - **Address/Contact:** 
   - Nous sommes une entreprise qui offrons des services de BTP
   - 
-  - Page � Immobilier
+  - Page é Immobilier
   - 
-  - Yaound�, Cameroun
+  - Yaoundé, Cameroun
   - 
   - +237 6 90 55 04 36
   - 
